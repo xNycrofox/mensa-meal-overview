@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 DTSTART:20261123T110000Z
 DTEND:20261123T120000Z
-DTSTAMP:20261122T051054Z
+DTSTAMP:20261123T051315Z
 UID:2026-11-23-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spaghetti mit Tomatenpesto, dazu Cashewkern-Topping oder vegetarische Alternative mit Goudakäse
@@ -22,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261124T110000Z
 DTEND:20261124T120000Z
-DTSTAMP:20261122T051054Z
+DTSTAMP:20261123T051315Z
 UID:2026-11-24-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Reistaler mit rotem Linsencurry , dazu Salat
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261125T110000Z
 DTEND:20261125T120000Z
-DTSTAMP:20261122T051054Z
+DTSTAMP:20261123T051315Z
 UID:2026-11-25-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Crispy Chicken Burger mit Ajvar- Hafer-Dip, Salat, Tomate, Gewürzgurke und Röstzwiebeln, dazu Pommes frites
@@ -48,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261126T110000Z
 DTEND:20261126T120000Z
-DTSTAMP:20261122T051054Z
+DTSTAMP:20261123T051315Z
 UID:2026-11-26-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Blumenkohl-Knuspermedaillon mit Kräutersoße, Petersilienkartoffeln und Salat
@@ -61,7 +61,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261127T110000Z
 DTEND:20261127T120000Z
-DTSTAMP:20261122T051054Z
+DTSTAMP:20261123T051316Z
 UID:2026-11-27-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Mediterrane Kartoffelpfanne Gyros Art mit Kirschtomaten, Rucola und Paprika oder vegetarische Alternative mit Hirtenkäse, dazu Salat
