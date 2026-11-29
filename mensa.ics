@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 DTSTART:20261130T110000Z
 DTEND:20261130T120000Z
-DTSTAMP:20261128T051031Z
+DTSTAMP:20261129T051102Z
 UID:2026-11-30-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Tortelloni Auflauf mit Basilikumsoße, dazu Salat
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261201T110000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261128T051031Z
+DTSTAMP:20261129T051102Z
 UID:2026-12-01-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Blumenkohl-Schnitzel mit Kräutersoße oder vegetarische Alternative mit Kräuterhollandaise und Petersilienkartoffeln
@@ -34,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261202T110000Z
 DTEND:20261202T120000Z
-DTSTAMP:20261128T051031Z
+DTSTAMP:20261129T051102Z
 UID:2026-12-02-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Feuerfleisch mit Rotkohl , dazu Kartoffelklöße oder Kartoffeln
@@ -47,7 +47,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T110000Z
 DTEND:20261203T120000Z
-DTSTAMP:20261128T051031Z
+DTSTAMP:20261129T051102Z
 UID:2026-12-03-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spätzlepfanne mit Gemüse, dazu Basilikumsoße und Rotkohlsalat
@@ -60,7 +60,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261204T110000Z
 DTEND:20261204T120000Z
-DTSTAMP:20261128T051031Z
+DTSTAMP:20261129T051102Z
 UID:2026-12-04-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Bunte Gemüseplatte mit Dillsoße und Kartoffelrösti
