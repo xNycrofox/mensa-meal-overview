@@ -6,22 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261201T110000Z
-DTEND:20261201T120000Z
-DTSTAMP:20261201T051516Z
-UID:2026-12-01-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Blumenkohl-Schnitzel mit Kräutersoße oder vegetarische Alternative mit Kräuterhollandaise und Petersilienkartoffeln
-  (Stud: 2.35€, Ma: 4.90€ | 🧀 Veg.)\n\n• Köttbullar schwedische Hackfleischbällchen mit Preiselbeersoße, dazu buntes Gemüse und Kartoffelpüree
-  (Stud: 3.97€, Ma: 7.22€)\n\n• Älpler Makkaroni mit Feldsalat
-  (Stud: 3.00€, Ma: 5.45€ | 🧀 Veg.)\n\n• Vanillemilchgrieß mit Zucker und Zimt, dazu Erdbeerkompott
-  (Stud: 2.70€, Ma: 4.90€ | 🧀 Veg.)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261202T110000Z
 DTEND:20261202T120000Z
-DTSTAMP:20261201T051516Z
+DTSTAMP:20261202T051431Z
 UID:2026-12-02-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Feuerfleisch mit Rotkohl , dazu Kartoffelklöße oder Kartoffeln
@@ -34,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261203T110000Z
 DTEND:20261203T120000Z
-DTSTAMP:20261201T051516Z
+DTSTAMP:20261202T051431Z
 UID:2026-12-03-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spätzlepfanne mit Gemüse, dazu Basilikumsoße und Rotkohlsalat
@@ -47,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261204T110000Z
 DTEND:20261204T120000Z
-DTSTAMP:20261201T051516Z
+DTSTAMP:20261202T051432Z
 UID:2026-12-04-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Bunte Gemüseplatte mit Dillsoße und Kartoffelrösti
@@ -59,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261207T110000Z
 DTEND:20261207T120000Z
-DTSTAMP:20261201T051517Z
+DTSTAMP:20261202T051432Z
 UID:2026-12-07-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Gemüselasagne mit Salat
@@ -72,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261208T110000Z
 DTEND:20261208T120000Z
-DTSTAMP:20261201T051517Z
+DTSTAMP:20261202T051432Z
 UID:2026-12-08-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Blumenkohl und Wurzelgemüse in Kräutercreme, dazu Kartoffelrösti
@@ -85,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T110000Z
 DTEND:20261209T120000Z
-DTSTAMP:20261201T051517Z
+DTSTAMP:20261202T051432Z
 UID:2026-12-09-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spicy Planted Pulled mit Zwiebeln und Paprika, dazu Pommes frites und Salat
@@ -98,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T110000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261201T051517Z
+DTSTAMP:20261202T051432Z
 UID:2026-12-10-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Seitangulasch mit Lebkuchen und Backpflaumen, dazu Haselnuss-Spätzle
@@ -111,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261211T110000Z
 DTEND:20261211T120000Z
-DTSTAMP:20261201T051517Z
+DTSTAMP:20261202T051432Z
 UID:2026-12-11-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Champignon-Lauchpfanne mit kleinen Kartoffelklößen , dazu Salat
