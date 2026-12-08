@@ -6,22 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261207T110000Z
-DTEND:20261207T120000Z
-DTSTAMP:20261207T051311Z
-UID:2026-12-07-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Gemüselasagne mit Salat
-  (Stud: 3.33€, Ma: 6.05€ | 🌱 Vegan)\n\n• Hähnchenbrust in Parmesanpanade mit Buttergemüse und Kartoffelpüree
-  (Stud: 3.99€, Ma: 7.25€)\n\n• Makkaroni mit Jagdwurstwürfel, dazu Tomatensoße und geriebener Gouda
-  (Stud: 2.35€, Ma: 4.90€)\n\n• Canneloni mit Spinatfüllung in Tomaten- Basilikumsoße
-  (Stud: 3.00€, Ma: 5.45€ | 🧀 Veg.)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261208T110000Z
 DTEND:20261208T120000Z
-DTSTAMP:20261207T051312Z
+DTSTAMP:20261208T051106Z
 UID:2026-12-08-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Blumenkohl und Wurzelgemüse in Kräutercreme, dazu Kartoffelrösti
@@ -34,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T110000Z
 DTEND:20261209T120000Z
-DTSTAMP:20261207T051312Z
+DTSTAMP:20261208T051106Z
 UID:2026-12-09-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spicy Planted Pulled mit Zwiebeln und Paprika, dazu Pommes frites und Salat
@@ -47,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T110000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261207T051312Z
+DTSTAMP:20261208T051107Z
 UID:2026-12-10-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Seitangulasch mit Lebkuchen und Backpflaumen, dazu Haselnuss-Spätzle
@@ -60,13 +47,72 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261211T110000Z
 DTEND:20261211T120000Z
-DTSTAMP:20261207T051312Z
+DTSTAMP:20261208T051107Z
 UID:2026-12-11-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Champignon-Lauchpfanne mit kleinen Kartoffelklößen , dazu Salat
   (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Szegediner Gulasch mit hausgemachten böhmischen Hefeknödeln oder Salzkartoffeln
   (Stud: 3.10€, Ma: 5.64€)\n\n• Backfischstücke mit Tatarensoße, gebackenen Kartoffelecken und Salat
   (Stud: 3.99€, Ma: 7.25€)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261214T110000Z
+DTEND:20261214T120000Z
+DTSTAMP:20261208T051107Z
+UID:2026-12-14-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Griechische Bratkartoffeln mit Gurken-Knoblauch-Dip und Salat vegetarische Alternative mit Hirtenkäse und Tsatsiki
+  (Stud: 3.00€, Ma: 5.45€ | 🌱 Vegan)\n\n• Putenschnitzel mit Zitrone , Cremechampignons und Petersilienkartoffeln
+  (Stud: 3.99€, Ma: 7.25€)\n\n• Bunter Gemüseeintopf mit Rindfleisch , dazu Brötchen
+  (Stud: 2.35€, Ma: 4.90€)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261215T110000Z
+DTEND:20261215T120000Z
+DTSTAMP:20261208T051107Z
+UID:2026-12-15-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Kichererbsen-Bohnencurry mit Basmati Reis und Salat
+  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Balkan-Burger mit Rindfleisch, Bacon, Salat, Tomate, Hirtenkäse, Ajvarcreme, dazu Pommes frites
+  (Stud: 4.50€, Ma: 8.18€)\n\n• Zwei Eierkuchen mit Puderzucker, dazu Sauerkirschen
+  (Stud: 2.90€, Ma: 5.27€ | 🧀 Veg.)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261216T110000Z
+DTEND:20261216T120000Z
+DTSTAMP:20261208T051107Z
+UID:2026-12-16-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Ratatouillegemüse mit Kräuter-Dip, dazu Kartoffelrösti
+  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Griechische Hackfleischpfanne mit Reisformnudeln, dazu Salat
+  (Stud: 3.99€, Ma: 7.25€)\n\n• Zucchini im Cornflakesmantel auf Karottensoße und Petersilienkartoffeln
+  (Stud: 2.90€, Ma: 5.27€ | 🌱 Vegan)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261217T110000Z
+DTEND:20261217T120000Z
+DTSTAMP:20261208T051107Z
+UID:2026-12-17-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Spaghetti mit Rucola- Petersilienpesto und Kirschtomaten, Vegetarische Alternative geriebener Gouda
+  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Schweinekeulenbraten in Schwarzbiersoße mit Bayrischkraut Kraut und Kartoffelklößen
+  (Stud: 3.33€, Ma: 6.05€)\n\n• Hausgemachte Sächsische Kartoffelpuffer Apfelmus
+  (Stud: 2.90€, Ma: 5.27€ | 🧀 Veg.)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261218T110000Z
+DTEND:20261218T120000Z
+DTSTAMP:20261208T051107Z
+UID:2026-12-18-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
+  (Stud: 3.33€, Ma: 6.05€ | 🌱 Vegan)\n\n• Makkaroni mit Gulaschsoße , dazu geriebener Gouda
+  (Stud: 2.35€, Ma: 4.90€)
 LOCATION:Mensa Johanna, Dresden
 END:VEVENT
 END:VCALENDAR
