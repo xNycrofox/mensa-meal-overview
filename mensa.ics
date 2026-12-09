@@ -6,22 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261208T110000Z
-DTEND:20261208T120000Z
-DTSTAMP:20261208T051106Z
-UID:2026-12-08-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Blumenkohl und Wurzelgemüse in Kräutercreme, dazu Kartoffelrösti
-  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Pulled Pork Burger Barbecue mit Salat, Gewürzgurke und Krautsalat im Sesambrötchen, dazu Pommes frites
-  (Stud: 4.05€, Ma: 7.36€)\n\n• Frühlingsrolle gefüllt mit buntem Gemüse und Mungosprossen, dazu Asiagemüse und Thaireis
-  (Stud: 3.99€, Ma: 7.25€ | 🌱 Vegan)\n\n• Milchreis mit Zucker und Zimt, dazu Sauerkirschen
-  (Stud: 2.70€, Ma: 4.90€ | 🧀 Veg.)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261209T110000Z
 DTEND:20261209T120000Z
-DTSTAMP:20261208T051106Z
+DTSTAMP:20261209T051325Z
 UID:2026-12-09-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spicy Planted Pulled mit Zwiebeln und Paprika, dazu Pommes frites und Salat
@@ -34,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T110000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051325Z
 UID:2026-12-10-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Seitangulasch mit Lebkuchen und Backpflaumen, dazu Haselnuss-Spätzle
@@ -47,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261211T110000Z
 DTEND:20261211T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051325Z
 UID:2026-12-11-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Champignon-Lauchpfanne mit kleinen Kartoffelklößen , dazu Salat
@@ -59,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T110000Z
 DTEND:20261214T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051325Z
 UID:2026-12-14-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Griechische Bratkartoffeln mit Gurken-Knoblauch-Dip und Salat vegetarische Alternative mit Hirtenkäse und Tsatsiki
@@ -71,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T110000Z
 DTEND:20261215T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051325Z
 UID:2026-12-15-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Kichererbsen-Bohnencurry mit Basmati Reis und Salat
@@ -83,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T110000Z
 DTEND:20261216T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051325Z
 UID:2026-12-16-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Ratatouillegemüse mit Kräuter-Dip, dazu Kartoffelrösti
@@ -95,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T110000Z
 DTEND:20261217T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051326Z
 UID:2026-12-17-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spaghetti mit Rucola- Petersilienpesto und Kirschtomaten, Vegetarische Alternative geriebener Gouda
@@ -107,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T110000Z
 DTEND:20261218T120000Z
-DTSTAMP:20261208T051107Z
+DTSTAMP:20261209T051326Z
 UID:2026-12-18-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
