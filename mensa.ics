@@ -6,22 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261210T110000Z
-DTEND:20261210T120000Z
-DTSTAMP:20261210T051355Z
-UID:2026-12-10-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Seitangulasch mit Lebkuchen und Backpflaumen, dazu Haselnuss-Spätzle
-  (Stud: 3.00€, Ma: 5.45€ | 🌱 Vegan)\n\n• Gebratene Entenkeule mit Orangensoße, dazu Apfelrotkohl und mit Croutons gefüllte grüne Klöße
-  (Stud: 4.99€, Ma: 9.07€)\n\n• Spanische Tortilla mit Tomaten-Paprikaragout , dazu Salat
-  (Stud: 2.35€, Ma: 4.90€ | 🧀 Veg.)\n\n• Hausgemachte Quarkkräppelchen mit Zucker
-  (Stud: 2.33€, Ma: 2.51€ | 🧀 Veg.)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261211T110000Z
 DTEND:20261211T120000Z
-DTSTAMP:20261210T051355Z
+DTSTAMP:20261211T051407Z
 UID:2026-12-11-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Champignon-Lauchpfanne mit kleinen Kartoffelklößen , dazu Salat
@@ -33,7 +20,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261214T110000Z
 DTEND:20261214T120000Z
-DTSTAMP:20261210T051356Z
+DTSTAMP:20261211T051407Z
 UID:2026-12-14-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Griechische Bratkartoffeln mit Gurken-Knoblauch-Dip und Salat vegetarische Alternative mit Hirtenkäse und Tsatsiki
@@ -45,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T110000Z
 DTEND:20261215T120000Z
-DTSTAMP:20261210T051356Z
+DTSTAMP:20261211T051407Z
 UID:2026-12-15-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Kichererbsen-Bohnencurry mit Basmati Reis und Salat
@@ -57,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T110000Z
 DTEND:20261216T120000Z
-DTSTAMP:20261210T051356Z
+DTSTAMP:20261211T051408Z
 UID:2026-12-16-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Ratatouillegemüse mit Kräuter-Dip, dazu Kartoffelrösti
@@ -69,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T110000Z
 DTEND:20261217T120000Z
-DTSTAMP:20261210T051356Z
+DTSTAMP:20261211T051408Z
 UID:2026-12-17-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spaghetti mit Rucola- Petersilienpesto und Kirschtomaten, Vegetarische Alternative geriebener Gouda
@@ -81,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T110000Z
 DTEND:20261218T120000Z
-DTSTAMP:20261210T051356Z
+DTSTAMP:20261211T051408Z
 UID:2026-12-18-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
