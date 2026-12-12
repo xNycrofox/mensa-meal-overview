@@ -6,21 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261211T110000Z
-DTEND:20261211T120000Z
-DTSTAMP:20261211T051407Z
-UID:2026-12-11-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Champignon-Lauchpfanne mit kleinen Kartoffelklößen , dazu Salat
-  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Szegediner Gulasch mit hausgemachten böhmischen Hefeknödeln oder Salzkartoffeln
-  (Stud: 3.10€, Ma: 5.64€)\n\n• Backfischstücke mit Tatarensoße, gebackenen Kartoffelecken und Salat
-  (Stud: 3.99€, Ma: 7.25€)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261214T110000Z
 DTEND:20261214T120000Z
-DTSTAMP:20261211T051407Z
+DTSTAMP:20261212T051228Z
 UID:2026-12-14-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Griechische Bratkartoffeln mit Gurken-Knoblauch-Dip und Salat vegetarische Alternative mit Hirtenkäse und Tsatsiki
@@ -32,7 +20,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261215T110000Z
 DTEND:20261215T120000Z
-DTSTAMP:20261211T051407Z
+DTSTAMP:20261212T051228Z
 UID:2026-12-15-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Kichererbsen-Bohnencurry mit Basmati Reis und Salat
@@ -44,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261216T110000Z
 DTEND:20261216T120000Z
-DTSTAMP:20261211T051408Z
+DTSTAMP:20261212T051228Z
 UID:2026-12-16-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Ratatouillegemüse mit Kräuter-Dip, dazu Kartoffelrösti
@@ -56,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T110000Z
 DTEND:20261217T120000Z
-DTSTAMP:20261211T051408Z
+DTSTAMP:20261212T051228Z
 UID:2026-12-17-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spaghetti mit Rucola- Petersilienpesto und Kirschtomaten, Vegetarische Alternative geriebener Gouda
@@ -68,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T110000Z
 DTEND:20261218T120000Z
-DTSTAMP:20261211T051408Z
+DTSTAMP:20261212T051228Z
 UID:2026-12-18-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
