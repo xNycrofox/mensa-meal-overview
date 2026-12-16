@@ -6,22 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261215T110000Z
-DTEND:20261215T120000Z
-DTSTAMP:20261215T051423Z
-UID:2026-12-15-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Kichererbsen-Bohnencurry mit Basmati Reis und Salat
-  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Balkan-Burger mit Rindfleisch, Bacon, Salat, Tomate, Hirtenkäse, Ajvarcreme, dazu Pommes frites
-  (Stud: 4.50€, Ma: 8.18€)\n\n• Zwei Eierkuchen mit Puderzucker, dazu Sauerkirschen
-  (Stud: 2.90€, Ma: 5.27€ | 🧀 Veg.)\n\n• Champignoncremesuppe
-  (Stud: 2.18€, Ma: 2.06€ | 🧀 Veg.)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261216T110000Z
 DTEND:20261216T120000Z
-DTSTAMP:20261215T051423Z
+DTSTAMP:20261216T050951Z
 UID:2026-12-16-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Ratatouillegemüse mit Kräuter-Dip, dazu Kartoffelrösti
@@ -33,7 +20,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261217T110000Z
 DTEND:20261217T120000Z
-DTSTAMP:20261215T051423Z
+DTSTAMP:20261216T050951Z
 UID:2026-12-17-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Spaghetti mit Rucola- Petersilienpesto und Kirschtomaten, Vegetarische Alternative geriebener Gouda
@@ -45,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261218T110000Z
 DTEND:20261218T120000Z
-DTSTAMP:20261215T051423Z
+DTSTAMP:20261216T050951Z
 UID:2026-12-18-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
