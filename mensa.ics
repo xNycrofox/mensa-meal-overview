@@ -6,21 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-DTSTART:20261217T110000Z
-DTEND:20261217T120000Z
-DTSTAMP:20261217T051000Z
-UID:2026-12-17-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Spaghetti mit Rucola- Petersilienpesto und Kirschtomaten, Vegetarische Alternative geriebener Gouda
-  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Schweinekeulenbraten in Schwarzbiersoße mit Bayrischkraut Kraut und Kartoffelklößen
-  (Stud: 3.33€, Ma: 6.05€)\n\n• Hausgemachte Sächsische Kartoffelpuffer Apfelmus
-  (Stud: 2.90€, Ma: 5.27€ | 🧀 Veg.)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261218T110000Z
 DTEND:20261218T120000Z
-DTSTAMP:20261217T051000Z
+DTSTAMP:20261218T050958Z
 UID:2026-12-18-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
