@@ -5,15 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
-BEGIN:VEVENT
-DTSTART:20261218T110000Z
-DTEND:20261218T120000Z
-DTSTAMP:20261218T050958Z
-UID:2026-12-18-mensa-johanna@mensa-meal-overview
-SUMMARY:🍽️ Mensa Johanna
-DESCRIPTION:• Brew Bites Lasagne Art Bolognese, dazu Salat
-  (Stud: 3.33€, Ma: 6.05€ | 🌱 Vegan)\n\n• Makkaroni mit Gulaschsoße , dazu geriebener Gouda
-  (Stud: 2.35€, Ma: 4.90€)
-LOCATION:Mensa Johanna, Dresden
-END:VEVENT
 END:VCALENDAR
