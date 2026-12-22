@@ -5,4 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Mensa Johanna Speiseplan
 X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+DTSTART:20270104T110000Z
+DTEND:20270104T120000Z
+DTSTAMP:20261222T051027Z
+UID:2027-01-04-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Gemüseragout Kokos-Curry mit Basmati Reis
+  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Spaghetti Bolognese, dazu geriebener Gouda
+  (Stud: 3.10€, Ma: 5.64€)\n\n• Linseneintopf süß-sauer mit Bockwurst, dazu Brötchen
+  (Stud: 2.90€, Ma: 5.27€)\n\n• Gefüllte Germknödel mit Heidelbeeren, dazu Puddingsoße Vanillegeschmack und Mohnzucker
+  (Stud: 2.70€, Ma: 4.90€ | 🧀 Veg.)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
 END:VCALENDAR
