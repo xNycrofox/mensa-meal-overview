@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 DTSTART:20270104T110000Z
 DTEND:20270104T120000Z
-DTSTAMP:20261222T051027Z
+DTSTAMP:20261223T051028Z
 UID:2027-01-04-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Gemüseragout Kokos-Curry mit Basmati Reis
@@ -16,6 +16,19 @@ DESCRIPTION:• Gemüseragout Kokos-Curry mit Basmati Reis
   (Stud: 3.10€, Ma: 5.64€)\n\n• Linseneintopf süß-sauer mit Bockwurst, dazu Brötchen
   (Stud: 2.90€, Ma: 5.27€)\n\n• Gefüllte Germknödel mit Heidelbeeren, dazu Puddingsoße Vanillegeschmack und Mohnzucker
   (Stud: 2.70€, Ma: 4.90€ | 🧀 Veg.)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270105T110000Z
+DTEND:20270105T120000Z
+DTSTAMP:20261223T051029Z
+UID:2027-01-05-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Gnocchipfanne mit Broccoli, Zucchini, Karotten und Kirschtomaten, dazu Karotten-Basilikumsoße
+  (Stud: 3.00€, Ma: 5.45€ | 🌱 Vegan)\n\n• Bratwurst mit Bratensoße, Sauerkraut und Kartoffelpüree
+  (Stud: 2.35€, Ma: 4.90€)\n\n• Schafskäse Ozmir mit Kräutersoße und Kartoffelrösti
+  (Stud: 3.36€, Ma: 6.11€ | 🧀 Veg.)\n\n• Pizza Kapstadt mit Wiener, Gewürzgurke und Röstzwiebeln
+  (Stud: 3.23€, Ma: 5.88€)
 LOCATION:Mensa Johanna, Dresden
 END:VEVENT
 END:VCALENDAR
