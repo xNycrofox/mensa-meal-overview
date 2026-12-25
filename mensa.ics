@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 DTSTART:20270104T110000Z
 DTEND:20270104T120000Z
-DTSTAMP:20261224T051024Z
+DTSTAMP:20261225T051032Z
 UID:2027-01-04-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Gemüseragout Kokos-Curry mit Basmati Reis
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270105T110000Z
 DTEND:20270105T120000Z
-DTSTAMP:20261224T051025Z
+DTSTAMP:20261225T051032Z
 UID:2027-01-05-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Gnocchipfanne mit Broccoli, Zucchini, Karotten und Kirschtomaten, dazu Karotten-Basilikumsoße
@@ -34,13 +34,26 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270106T110000Z
 DTEND:20270106T120000Z
-DTSTAMP:20261224T051025Z
+DTSTAMP:20261225T051032Z
 UID:2027-01-06-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Blumenkohl-Knuspermedaillon mit Kräutersoße und Süßkartoffelpüree
   (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Schweinesteak au four mit buntem Gemüse und Bratkartoffeln
   (Stud: 4.22€, Ma: 7.67€)\n\n• hausgemachte Semmelknödel mit Sahnepilzen und geriebener Gouda, dazu Salat
   (Stud: 3.36€, Ma: 6.11€ | 🧀 Veg.)\n\n• Wraps Caprese mit Basilikumfrischkäse, Tomate, Eisbergsalat und Mozzarella
+  (Stud: 2.90€, Ma: 5.27€ | 🧀 Veg.)
+LOCATION:Mensa Johanna, Dresden
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270107T110000Z
+DTEND:20270107T120000Z
+DTSTAMP:20261225T051033Z
+UID:2027-01-07-mensa-johanna@mensa-meal-overview
+SUMMARY:🍽️ Mensa Johanna
+DESCRIPTION:• Sächsische Kartoffelsuppe mit Falafelbällchen, dazu Brötchen
+  (Stud: 2.35€, Ma: 4.90€ | 🌱 Vegan)\n\n• Coq au vin Hähnchenbrust in Rotwein geschmort, dazu Buttererbsen und Herzoginkartoffeln
+  (Stud: 3.99€, Ma: 7.25€)\n\n• Gebackener Hirtenkäse mit Mango-Dip, Bratkartoffeln und Salat
+  (Stud: 3.72€, Ma: 6.76€ | 🧀 Veg.)\n\n• Buttermilchplinsen mit Puderzucker und Apfelmus
   (Stud: 2.90€, Ma: 5.27€ | 🧀 Veg.)
 LOCATION:Mensa Johanna, Dresden
 END:VEVENT
