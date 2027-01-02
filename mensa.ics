@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 DTSTART:20270104T110000Z
 DTEND:20270104T120000Z
-DTSTAMP:20270101T051034Z
+DTSTAMP:20270102T050934Z
 UID:2027-01-04-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Gemüseragout Kokos-Curry mit Basmati Reis
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270105T110000Z
 DTEND:20270105T120000Z
-DTSTAMP:20270101T051034Z
+DTSTAMP:20270102T050934Z
 UID:2027-01-05-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Gnocchipfanne mit Broccoli, Zucchini, Karotten und Kirschtomaten, dazu Karotten-Basilikumsoße
@@ -34,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270106T110000Z
 DTEND:20270106T120000Z
-DTSTAMP:20270101T051035Z
+DTSTAMP:20270102T050934Z
 UID:2027-01-06-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Blumenkohl-Knuspermedaillon mit Kräutersoße und Süßkartoffelpüree
@@ -47,7 +47,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270107T110000Z
 DTEND:20270107T120000Z
-DTSTAMP:20270101T051035Z
+DTSTAMP:20270102T050934Z
 UID:2027-01-07-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Sächsische Kartoffelsuppe mit Falafelbällchen, dazu Brötchen
@@ -60,7 +60,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270108T110000Z
 DTEND:20270108T120000Z
-DTSTAMP:20270101T051035Z
+DTSTAMP:20270102T050934Z
 UID:2027-01-08-mensa-johanna@mensa-meal-overview
 SUMMARY:🍽️ Mensa Johanna
 DESCRIPTION:• Kross gebratene Curry-Tofuwürfel mit Kartoffel- Zucchinipfanne und Salat
